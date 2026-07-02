@@ -1,0 +1,559 @@
+<!doctype html>
+
+<html class="scroll-smooth" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Reserve Your Table | AKOLU MANA</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Montserrat:wght@400;600;700&family=Libre+Franklin:wght@300;400;600&family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@100..900&family=Montserrat:wght@100..900&family=Playfair+Display:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary": "#ffffff",
+              "on-surface-variant": "#4e453c",
+              surface: "#fbf9f8",
+              "outline-variant": "#d1c4b8",
+              "on-primary-fixed": "#291801",
+              "on-primary-container": "#5b4525",
+              "tertiary-container": "#bcb7af",
+              "surface-dim": "#dcd9d9",
+              "on-secondary-container": "#3d617d",
+              "surface-container-highest": "#e4e2e1",
+              outline: "#7f756a",
+              "inverse-surface": "#303030",
+              "on-tertiary-container": "#4b4842",
+              "inverse-on-surface": "#f3f0f0",
+              "surface-container-low": "#f6f3f2",
+              "primary-container": "#d2b38b",
+              "surface-container": "#f0eded",
+              "on-secondary": "#ffffff",
+              "on-tertiary": "#ffffff",
+              "primary-fixed": "#ffddb3",
+              "on-tertiary-fixed": "#1d1b16",
+              "on-tertiary-fixed-variant": "#494640",
+              "surface-container-high": "#eae8e7",
+              "secondary-fixed": "#cce6ff",
+              "surface-tint": "#725a39",
+              "secondary-fixed-dim": "#a7cbeb",
+              background: "#fbf9f8",
+              "tertiary-fixed-dim": "#cbc6bd",
+              "on-background": "#1b1c1c",
+              "error-container": "#ffdad6",
+              "surface-variant": "#e4e2e1",
+              "on-surface": "#1b1c1c",
+              primary: "#725a39",
+              "on-secondary-fixed": "#001e31",
+              "on-primary-fixed-variant": "#594323",
+              tertiary: "#615e57",
+              "on-error-container": "#93000a",
+              "tertiary-fixed": "#e7e2d9",
+              "surface-container-lowest": "#ffffff",
+              error: "#ba1a1a",
+              "on-error": "#ffffff",
+              secondary: "#3e627f",
+              "surface-bright": "#fbf9f8",
+              "on-secondary-fixed-variant": "#254a66",
+              "inverse-primary": "#e1c199",
+              "primary-fixed-dim": "#e1c199",
+              "secondary-container": "#b7dbfd",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            spacing: {
+              "margin-desktop": "64px",
+              "container-max": "1280px",
+              unit: "8px",
+              "margin-mobile": "20px",
+              gutter: "24px",
+            },
+            fontFamily: {
+              "display-lg-mobile": ["Playfair Display"],
+              "headline-md": ["Playfair Display"],
+              "display-lg": ["Playfair Display"],
+              "label-sm": ["Montserrat"],
+              "body-md": ["Libre Franklin"],
+              "body-lg": ["Libre Franklin"],
+              "headline-lg": ["Playfair Display"],
+            },
+            fontSize: {
+              "display-lg-mobile": [
+                "40px",
+                {
+                  lineHeight: "48px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-md": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "display-lg": [
+                "64px",
+                {
+                  lineHeight: "72px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "label-sm": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.1em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "headline-lg": [
+                "32px",
+                { lineHeight: "40px", fontWeight: "600" },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        background-color: #f4eee5;
+        color: #1b1c1c;
+        -webkit-font-smoothing: antialiased;
+      }
+      .bg-pattern {
+        background-image: radial-gradient(#d2b38b 0.5px, transparent 0.5px);
+        background-size: 24px 24px;
+        opacity: 0.15;
+      }
+      .form-underline {
+        border-bottom: 1px solid rgba(210, 179, 139, 0.4);
+        background: transparent;
+        transition: border-color 0.3s ease;
+      }
+      .form-underline:focus {
+        outline: none;
+        border-bottom: 1px solid #725a39;
+        box-shadow: none;
+      }
+      .time-pill.active {
+        background-color: #173e59;
+        color: #f4eee5;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body class="font-body-md text-body-md overflow-x-hidden">
+    <!-- Top Navigation (Shell from JSON) -->
+    <nav
+      class="fixed top-0 w-full z-50 bg-[#f4eee5]/90 backdrop-blur-md border-b border-[#d2b38b]/20"
+    >
+      <div
+        class="max-w-7xl mx-auto flex items-center justify-between h-20 px-6"
+      >
+        <!-- Logo -->
+        <a href="index.html">
+          <img
+            src="logo.png"
+            alt="AKOLU MANA"
+            class="h-14 md:h-16 w-auto object-contain"
+          />
+        </a>
+
+        <!-- Navigation -->
+        <div class="hidden md:flex items-center gap-10">
+          <a
+            href="index.html#story"
+            class="uppercase tracking-[0.2em] text-sm text-[#173e59] hover:text-[#d2b38b] transition"
+          >
+            Story
+          </a>
+
+          <a
+            href="index.html#menu"
+            class="uppercase tracking-[0.2em] text-sm text-[#173e59] hover:text-[#d2b38b] transition"
+          >
+            Menu
+          </a>
+
+          <a
+            href="reservation.html"
+            class="uppercase tracking-[0.2em] text-sm text-[#173e59] hover:text-[#d2b38b] transition"
+          >
+            Reservations
+          </a>
+        </div>
+
+        <!-- Button -->
+        <a
+          href="#reservationForm"
+          class="bg-[#173e59] text-[#f4eee5] px-6 py-3 uppercase tracking-[0.2em] text-sm hover:bg-[#214d6b] transition"
+        >
+          Reserve
+        </a>
+      </div>
+    </nav>
+    <!-- Main Content -->
+    <main class="relative pt-32 pb-24 min-h-screen">
+      <!-- Background decorative elements -->
+      <div class="absolute inset-0 bg-pattern pointer-events-none"></div>
+      <div
+        class="absolute top-0 right-0 w-1/3 h-full bg-gradient-to-l from-primary/5 to-transparent pointer-events-none"
+      ></div>
+      <div
+        class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10"
+      >
+        <!-- Hero Section -->
+        <section
+          class="text-center mb-16 space-y-6 animate-in fade-in duration-1000 slide-in-from-bottom-4"
+        >
+          <h1
+            class="font-display-lg text-display-lg-mobile md:text-display-lg text-primary uppercase tracking-tight"
+          >
+            Reserve Your Table
+          </h1>
+          <p
+            class="font-body-lg text-body-lg max-w-2xl mx-auto text-on-surface-variant italic"
+          >
+            Experience the spirit of the islands through sophisticated coastal
+            flavors and warm Polynesian hospitality.
+          </p>
+          <div class="w-16 h-px bg-primary-container mx-auto"></div>
+        </section>
+        <!-- Reservation Canvas -->
+        <div class="grid md:grid-cols-12 gap-gutter items-start">
+          <!-- Left Sidebar: Visual/Info -->
+          <div class="md:col-span-4 hidden md:block space-y-12">
+            <div class="relative group aspect-[3/4] overflow-hidden rounded-lg">
+              <img
+                class="object-cover w-full h-full transition-transform duration-700 group-hover:scale-105"
+                data-alt="A luxury restaurant interior at dusk with warm golden lighting, high-end minimalist coastal furniture, and a sophisticated navy and cream color palette. The atmosphere is serene and exclusive with artisanal textures."
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuAI6z6Jp5MKFvEDFQ6tKBbirzq76D8KO8CtA1KT6w8sUw7UCuFuQPhpX6Pas_Jra4fSYprcmtRB0m5VsYKnUiC0TVECdwosiPhxEmkcI58clUsqBmgEGrGwT8V22_DbOXffw2FdAJkLlgvjrQtAes9xiAHNZkj6vvrCbZn57j8LVRCKeQgGfHBLcUylqNlSjBDhrP4znUWbuj20esKZMTvwC0cYNjQqmvexx_gXrvztohAdsbCUv1M4jnpqwoxNWOALAQBLd8j9Jpw"
+              />
+            </div>
+            <div class="space-y-4 border-l border-primary-container/30 pl-6">
+              <h3 class="font-headline-md text-headline-md text-primary">
+                Dinner Service
+              </h3>
+              <p class="font-body-md text-on-surface-variant">
+                Daily 5:30 PM — 11:00 PM
+              </p>
+              <p class="font-body-md text-on-surface-variant">
+                Valet parking available at the grand entrance. Cocktail attire
+                recommended.
+              </p>
+            </div>
+          </div>
+          <!-- Right Canvas: Booking Form -->
+          <div
+            class="md:col-span-8 bg-surface/60 backdrop-blur-sm p-8 md:p-12 rounded-xl border border-primary-container/10 shadow-xl shadow-primary/5"
+          >
+            <form class="space-y-12" id="reservationForm">
+              <!-- Step 1: Occasion Details -->
+              <div class="space-y-8">
+                <h2
+                  class="font-label-sm text-label-sm text-primary uppercase tracking-[0.2em]"
+                >
+                  01. Visit Details
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                  <div class="flex flex-col space-y-2">
+                    <label
+                      class="font-label-sm text-label-sm text-on-surface-variant uppercase"
+                      >Date</label
+                    >
+                    <input
+                      class="form-underline font-body-lg py-2"
+                      required=""
+                      type="date"
+                    />
+                  </div>
+                  <div class="flex flex-col space-y-2">
+                    <label
+                      class="font-label-sm text-label-sm text-on-surface-variant uppercase"
+                      >Party Size</label
+                    >
+                    <select
+                      class="form-underline font-body-lg py-2 appearance-none cursor-pointer"
+                    >
+                      <option value="1">1 Guest</option>
+                      <option selected="" value="2">2 Guests</option>
+                      <option value="4">4 Guests</option>
+                      <option value="6">6 Guests</option>
+                      <option value="8">8 Guests</option>
+                      <option value="10">10 Guests</option>
+                      <option value="11+">11+ (Special Inquiry)</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="space-y-4">
+                  <label
+                    class="font-label-sm text-label-sm text-on-surface-variant uppercase"
+                    >Available Times</label
+                  >
+                  <div class="flex flex-wrap gap-3">
+                    <button
+                      class="time-pill px-6 py-2 border border-primary-container/40 rounded-full font-label-sm text-on-surface transition-all hover:border-primary active:scale-95"
+                      type="button"
+                    >
+                      17:30
+                    </button>
+                    <button
+                      class="time-pill px-6 py-2 border border-primary-container/40 rounded-full font-label-sm text-on-surface transition-all hover:border-primary active:scale-95"
+                      type="button"
+                    >
+                      18:00
+                    </button>
+                    <button
+                      class="time-pill active px-6 py-2 border border-primary-container/40 rounded-full font-label-sm transition-all active:scale-95"
+                      type="button"
+                    >
+                      19:15
+                    </button>
+                    <button
+                      class="time-pill px-6 py-2 border border-primary-container/40 rounded-full font-label-sm text-on-surface transition-all hover:border-primary active:scale-95"
+                      type="button"
+                    >
+                      20:30
+                    </button>
+                    <button
+                      class="time-pill px-6 py-2 border border-primary-container/40 rounded-full font-label-sm text-on-surface transition-all hover:border-primary active:scale-95"
+                      type="button"
+                    >
+                      21:00
+                    </button>
+                  </div>
+                </div>
+              </div>
+              <!-- Step 2: Guest Details -->
+              <div class="space-y-8 pt-8 border-t border-primary-container/10">
+                <h2
+                  class="font-label-sm text-label-sm text-primary uppercase tracking-[0.2em]"
+                >
+                  02. Guest Information
+                </h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                  <div class="flex flex-col space-y-2">
+                    <label
+                      class="font-label-sm text-label-sm text-on-surface-variant uppercase"
+                      >Full Name</label
+                    >
+                    <input
+                      class="form-underline font-body-lg py-2"
+                      placeholder="Your name"
+                      required=""
+                      type="text"
+                    />
+                  </div>
+                  <div class="flex flex-col space-y-2">
+                    <label
+                      class="font-label-sm text-label-sm text-on-surface-variant uppercase"
+                      >Email Address</label
+                    >
+                    <input
+                      class="form-underline font-body-lg py-2"
+                      placeholder="email@address.com"
+                      required=""
+                      type="email"
+                    />
+                  </div>
+                  <div class="flex flex-col space-y-2">
+                    <label
+                      class="font-label-sm text-label-sm text-on-surface-variant uppercase"
+                      >Phone Number</label
+                    >
+                    <input
+                      class="form-underline font-body-lg py-2"
+                      placeholder="+1 (000) 000-0000"
+                      required=""
+                      type="tel"
+                    />
+                  </div>
+                  <div class="flex flex-col space-y-2">
+                    <label
+                      class="font-label-sm text-label-sm text-on-surface-variant uppercase"
+                      >Occasion</label
+                    >
+                    <input
+                      class="form-underline font-body-lg py-2"
+                      placeholder="Birthday, Anniversary, etc."
+                      type="text"
+                    />
+                  </div>
+                </div>
+                <div class="flex flex-col space-y-2">
+                  <label
+                    class="font-label-sm text-label-sm text-on-surface-variant uppercase"
+                    >Special Requests or Dietary Requirements</label
+                  >
+                  <textarea
+                    class="form-underline font-body-lg py-2 resize-none"
+                    placeholder="Please let us know if you have any allergies or specific seating preferences..."
+                    rows="3"
+                  ></textarea>
+                </div>
+              </div>
+              <!-- Submit Section -->
+              <div class="pt-12 flex flex-col items-center gap-6">
+                <button
+                  class="w-full md:w-auto px-16 py-4 bg-[#173e59] text-[#d2b38b] font-label-sm uppercase tracking-widest rounded transition-all hover:bg-[#1a4a6b] hover:shadow-2xl hover:-translate-y-0.5 active:translate-y-0 active:scale-95"
+                  type="submit"
+                >
+                  Confirm Reservation
+                </button>
+                <p
+                  class="font-label-sm text-[10px] text-on-surface-variant/60 uppercase tracking-tighter"
+                >
+                  By confirming, you agree to our reservation and cancellation
+                  policy.
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+        <!-- Group Dining Section -->
+        <section class="mt-32 pt-24 border-t border-primary-container/20">
+          <div class="flex flex-col md:flex-row items-center gap-12">
+            <div class="md:w-1/2 space-y-6">
+              <h2 class="font-display-lg text-headline-lg text-primary">
+                Private Gatherings
+              </h2>
+              <p class="font-body-lg text-on-surface-variant">
+                Planning a celebration for more than 10 guests? Our private
+                dining curators specialize in creating bespoke island
+                experiences for large groups, weddings, and corporate events.
+              </p>
+              <a
+                class="inline-flex items-center gap-2 font-label-sm text-primary uppercase tracking-widest hover:gap-4 transition-all duration-300"
+                href="#"
+              >
+                Private Dining Inquiry
+                <span class="material-symbols-outlined text-sm"
+                  >arrow_forward</span
+                >
+              </a>
+            </div>
+            <div class="md:w-1/2 w-full grid grid-cols-2 gap-4">
+              <div class="h-48 overflow-hidden rounded-lg">
+                <img
+                  class="w-full h-full object-cover"
+                  data-alt="A beautifully set long wooden dining table for a large group in an outdoor tropical terrace at night. Hanging woven lanterns illuminate the space with a warm amber glow. The table is decorated with exotic white flowers and minimalist gold cutlery."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuARw2DEWbzOXYSbiDCP_90rPJgniXnbcuV7S5AhVetFj9LSOeQ45MGELq0y5wpOkQprRF0yZHes0eIwY62xOCPf5C3dCeaJ2KQQ1nxsYgOH7JeBUbeBPGldjPt5egucvVNCIr-xqfLQsbHkGR4dShESQuzyd-79g8WLXHe7A-ECCwXPk5QjmDgCoT-i5Q7Wi9UalziXBw8V1fuAKeDvf4aVA4bZ1o-rE8bn9PxshG4l7PQoUCH3K0OmK3MPR6hSdDya-kyKHF6lQ_Q"
+                />
+              </div>
+              <div class="h-48 overflow-hidden rounded-lg mt-8">
+                <img
+                  class="w-full h-full object-cover"
+                  data-alt="Close up of high-end tropical cocktails being served on a black stone tray. The drinks are garnished with orchid flowers and gold leaf. The lighting is moody and sophisticated, reflecting the premium nightlife of the coastal venue."
+                  src="https://lh3.googleusercontent.com/aida-public/AB6AXuCGoXim5fr4cI8OneB4iO2neUEPwHzUKktD7FO51PkVir-ZM8tF0_f1duJdLUNk5uGSno9xmj0InHP0iVmxOUV7zoSEkogvcUeS4h5iGAg7RKfcsvlQ0nWQHvuaCkzNH1ZYmJ1jQ693Qj5WQAldnK7v9rB0u4WDr07nc4XcqsUzLm01YPmc-XUcgxjyE7IFxlR0nOZLhnfxQlJBq9aCyVrNBGbN7Vrr0ktUuOmdPCtgkwp0g03pDDVNqOYz02p_WyjuwchLh75QtEk"
+                />
+              </div>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+    <!-- Footer (from JSON) -->
+    <footer
+      class="w-full py-12 bg-surface-container dark:bg-surface-container-highest border-t border-outline-variant/20"
+    >
+      <div
+        class="flex flex-col items-center gap-8 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto"
+      >
+        <div class="font-display-lg text-headline-lg text-primary">
+          AKOLU MANA
+        </div>
+        <div class="flex flex-wrap justify-center gap-8 md:gap-12">
+          <a
+            class="font-label-sm text-label-sm md:font-body-md md:text-body-md text-on-surface-variant hover:text-primary transition-all duration-300"
+            href="#"
+            >Story</a
+          >
+          <a
+            class="font-label-sm text-label-sm md:font-body-md md:text-body-md text-on-surface-variant hover:text-primary transition-all duration-300"
+            href="#"
+            >Menu</a
+          >
+          <a
+            class="font-label-sm text-label-sm md:font-body-md md:text-body-md text-primary underline underline-offset-4"
+            href="#"
+            >Reservations</a
+          >
+          <a
+            class="font-label-sm text-label-sm md:font-body-md md:text-body-md text-on-surface-variant hover:text-primary transition-all duration-300"
+            href="#"
+            >Location</a
+          >
+        </div>
+        <p
+          class="font-label-sm text-label-sm md:font-body-md md:text-body-md text-secondary dark:text-secondary-fixed-dim opacity-60"
+        >
+          © 2024 AKOLU MANA. ALL RIGHTS RESERVED.
+        </p>
+      </div>
+    </footer>
+    <script>
+      // Micro-interaction for time pills
+      document.querySelectorAll(".time-pill").forEach((button) => {
+        button.addEventListener("click", () => {
+          document.querySelectorAll(".time-pill").forEach((b) => {
+            b.classList.remove("active", "bg-[#173e59]", "text-[#f4eee5]");
+            b.classList.add("text-on-surface");
+          });
+          button.classList.add("active", "bg-[#173e59]", "text-[#f4eee5]");
+          button.classList.remove("text-on-surface");
+        });
+      });
+
+      // Simple form handling simulation
+      document
+        .getElementById("reservationForm")
+        .addEventListener("submit", (e) => {
+          e.preventDefault();
+          const btn = e.target.querySelector('button[type="submit"]');
+          const originalText = btn.innerHTML;
+          btn.innerHTML = "Processing...";
+          btn.disabled = true;
+
+          setTimeout(() => {
+            btn.innerHTML = "Reservation Confirmed";
+            btn.style.backgroundColor = "#725a39";
+            btn.style.color = "#ffffff";
+            alert(
+              "Thank you. Your reservation request has been received. A confirmation email is on its way.",
+            );
+          }, 1500);
+        });
+
+      // Parallax effect for decorative elements
+      window.addEventListener("scroll", () => {
+        const pattern = document.querySelector(".bg-pattern");
+        let offset = window.pageYOffset;
+        pattern.style.backgroundPositionY = offset * 0.2 + "px";
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,445 @@
+<!doctype html>
+<html class="scroll-smooth" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Reservation Confirmed | AKOLU MANA</title>
+    <meta
+      content="Your reservation at AKOLU MANA is confirmed. We look forward to welcoming you to our coastal sanctuary."
+      name="description"
+    />
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;display=swap"
+      rel="stylesheet"
+    />
+    <!-- Icons -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <!-- Tailwind -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <!-- Theme Config -->
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "inverse-surface": "#203243",
+              "tertiary-container": "#24231e",
+              outline: "#74777e",
+              "on-primary-fixed-variant": "#334863",
+              "on-primary": "#ffffff",
+              "primary-fixed-dim": "#b3c8e8",
+              "on-error": "#ffffff",
+              "on-tertiary-container": "#8c8a83",
+              "surface-variant": "#d1e4fb",
+              "primary-container": "#0d243d",
+              "on-secondary-fixed": "#271900",
+              "surface-tint": "#4b607c",
+              "error-container": "#ffdad6",
+              primary: "#000e20",
+              "on-primary-fixed": "#041c35",
+              "on-error-container": "#93000a",
+              "on-secondary": "#ffffff",
+              error: "#ba1a1a",
+              "surface-container-lowest": "#ffffff",
+              "primary-fixed": "#d3e4ff",
+              "surface-bright": "#f7f9ff",
+              surface: "#f7f9ff",
+              "secondary-fixed": "#ffdea8",
+              "surface-container-high": "#d9eaff",
+              "secondary-container": "#fdd798",
+              "surface-container": "#e3efff",
+              "tertiary-fixed": "#e6e2da",
+              "surface-container-highest": "#d1e4fb",
+              tertiary: "#0e0d09",
+              "on-secondary-fixed-variant": "#5b4311",
+              "tertiary-fixed-dim": "#c9c6bf",
+              "on-surface": "#091d2e",
+              secondary: "#755a26",
+              "secondary-fixed-dim": "#e6c183",
+              "on-tertiary-fixed": "#1c1c17",
+              "inverse-on-surface": "#e8f2ff",
+              "on-primary-container": "#778caa",
+              "outline-variant": "#c4c6ce",
+              "on-background": "#091d2e",
+              "on-surface-variant": "#44474d",
+              "on-secondary-container": "#785c29",
+              "surface-dim": "#c9dcf3",
+              "on-tertiary": "#ffffff",
+              background: "#f7f9ff",
+              "inverse-primary": "#b3c8e8",
+              "on-tertiary-fixed-variant": "#484741",
+              "surface-container-low": "#edf4ff",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              "margin-edge": "32px",
+              unit: "8px",
+              "container-max": "1200px",
+              "section-padding": "80px",
+              gutter: "24px",
+            },
+            fontFamily: {
+              "label-sm": ["Manrope"],
+              "display-lg": ["Playfair Display"],
+              "body-md": ["Manrope"],
+              "body-lg": ["Manrope"],
+              "headline-md": ["Playfair Display"],
+              "headline-lg": ["Playfair Display"],
+              "headline-lg-mobile": ["Playfair Display"],
+            },
+            fontSize: {
+              "label-sm": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.1em",
+                  fontWeight: "700",
+                },
+              ],
+              "display-lg": [
+                "48px",
+                {
+                  lineHeight: "56px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "headline-md": [
+                "24px",
+                {
+                  lineHeight: "32px",
+                  letterSpacing: "0.05em",
+                  fontWeight: "600",
+                },
+              ],
+              "headline-lg": [
+                "32px",
+                { lineHeight: "40px", fontWeight: "600" },
+              ],
+              "headline-lg-mobile": [
+                "28px",
+                { lineHeight: "36px", fontWeight: "600" },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 300,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .diamond-pattern {
+        background-color: transparent;
+        background-image: radial-gradient(
+          circle at 2px 2px,
+          rgba(117, 90, 38, 0.15) 1px,
+          transparent 0
+        );
+        background-size: 24px 24px;
+      }
+      .brass-corner {
+        position: absolute;
+        width: 40px;
+        height: 40px;
+        border: 1px solid #755a26;
+      }
+      .brass-corner-tl {
+        top: 12px;
+        left: 12px;
+        border-right: 0;
+        border-bottom: 0;
+      }
+      .brass-corner-tr {
+        top: 12px;
+        right: 12px;
+        border-left: 0;
+        border-bottom: 0;
+      }
+      .brass-corner-bl {
+        bottom: 12px;
+        left: 12px;
+        border-right: 0;
+        border-top: 0;
+      }
+      .brass-corner-br {
+        bottom: 12px;
+        right: 12px;
+        border-left: 0;
+        border-top: 0;
+      }
+
+      @keyframes fadeInScale {
+        0% {
+          opacity: 0;
+          transform: scale(0.95);
+        }
+        100% {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+      .animate-success {
+        animation: fadeInScale 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-primary text-on-primary font-body-md min-h-screen flex flex-col selection:bg-secondary selection:text-primary"
+  >
+    <!-- Header (TopAppBar) -->
+    <!-- Content logic: Sub-page/Transactional suppresses standard nav, simplified TopAppBar used -->
+    <header
+      class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto border-b border-secondary/20 bg-primary"
+    >
+      <div class="flex items-center gap-4">
+        <span
+          class="material-symbols-outlined text-secondary cursor-pointer hover:opacity-70 transition-opacity"
+          >menu</span
+        >
+        <a href="code.html"
+          ><h1
+            class="font-display-lg text-headline-md tracking-widest text-secondary uppercase"
+          >
+            AKOLU MANA
+          </h1></a
+        >
+      </div>
+      <a
+        href="code.html"
+        class="font-label-sm text-label-sm px-6 py-2 border border-secondary text-secondary hover:bg-secondary hover:text-primary transition-all duration-300 text-center"
+        >MENU</a
+      >
+    </header>
+    <!-- Main Content Canvas -->
+    <main
+      class="flex-grow flex items-center justify-center pt-24 pb-12 px-margin-edge relative overflow-hidden"
+    >
+      <!-- Atmospheric Background Element -->
+      <div
+        class="absolute inset-0 diamond-pattern opacity-20 pointer-events-none"
+      ></div>
+      <!-- Confirmation Card -->
+      <div
+        class="relative w-full max-w-2xl bg-primary-container border border-secondary/30 p-12 md:p-16 flex flex-col items-center text-center animate-success"
+      >
+        <!-- Decorative Corners -->
+        <div class="brass-corner brass-corner-tl"></div>
+        <div class="brass-corner brass-corner-tr"></div>
+        <div class="brass-corner brass-corner-bl"></div>
+        <div class="brass-corner brass-corner-br"></div>
+        <!-- Success Icon -->
+        <div class="mb-10 relative">
+          <div
+            class="absolute inset-0 bg-secondary blur-2xl opacity-10 rounded-full scale-150"
+          ></div>
+          <div
+            class="w-20 h-20 border border-secondary flex items-center justify-center rotate-45 group"
+          >
+            <span
+              class="material-symbols-outlined text-secondary text-4xl -rotate-45"
+              style="font-variation-settings: &quot;wght&quot; 200"
+              >check</span
+            >
+          </div>
+        </div>
+        <!-- Message -->
+        <div class="space-y-4 mb-12">
+          <h2
+            class="font-display-lg text-display-lg text-secondary uppercase tracking-tight"
+          >
+            Thank You
+          </h2>
+          <p
+            class="font-body-lg text-body-lg text-on-primary-container max-w-md mx-auto"
+          >
+            Your table at AKOLU MANA has been secured. A confirmation email with
+            your arrival details has been sent.
+          </p>
+        </div>
+        <!-- Booking Summary Bento Box -->
+        <div
+          class="w-full grid grid-cols-1 md:grid-cols-3 gap-0 border border-secondary/20 mb-12 bg-primary/40"
+        >
+          <div
+            class="p-6 border-b md:border-b-0 md:border-r border-secondary/20"
+          >
+            <p
+              class="font-label-sm text-label-sm text-secondary uppercase mb-2"
+            >
+              Party Size
+            </p>
+            <p class="font-headline-md text-headline-md text-on-primary italic">
+              Table for 2
+            </p>
+          </div>
+          <div
+            class="p-6 border-b md:border-b-0 md:border-r border-secondary/20"
+          >
+            <p
+              class="font-label-sm text-label-sm text-secondary uppercase mb-2"
+            >
+              Date
+            </p>
+            <p class="font-headline-md text-headline-md text-on-primary italic">
+              Oct 15th
+            </p>
+          </div>
+          <div class="p-6">
+            <p
+              class="font-label-sm text-label-sm text-secondary uppercase mb-2"
+            >
+              Time
+            </p>
+            <p class="font-headline-md text-headline-md text-on-primary italic">
+              7:00 PM
+            </p>
+          </div>
+        </div>
+        <!-- Action Cluster -->
+        <div
+          class="flex flex-col sm:flex-row items-center gap-6 w-full sm:w-auto"
+        >
+          <a
+            class="w-full sm:w-48 bg-secondary text-primary font-label-sm text-label-sm py-4 tracking-[0.2em] hover:bg-secondary-fixed-dim transition-all duration-300 text-center"
+            href="code.html"
+          >
+            VIEW MENU
+          </a>
+          <a
+            class="w-full sm:w-48 border border-secondary text-secondary font-label-sm text-label-sm py-4 tracking-[0.2em] hover:bg-secondary/10 transition-all duration-300 text-center"
+            href="code.html"
+          >
+            RETURN HOME
+          </a>
+        </div>
+        <!-- Heritage Detail -->
+        <div class="mt-16 opacity-30">
+          <div class="h-px w-24 bg-secondary mx-auto mb-6"></div>
+          <p
+            class="font-label-sm text-[10px] tracking-[0.3em] text-secondary uppercase"
+          >
+            Honoring the Spirit of the Islands
+          </p>
+        </div>
+      </div>
+      <!-- Decorative Side Graphic (Right) -->
+      <div
+        class="hidden lg:block absolute right-0 top-1/2 -translate-y-1/2 w-32 h-2/3 border-l border-secondary/10 overflow-hidden"
+      >
+        <div class="h-full w-full diamond-pattern opacity-10"></div>
+      </div>
+      <!-- Decorative Image Context -->
+      <div
+        class="absolute -bottom-20 -left-20 w-80 h-80 opacity-20 pointer-events-none rotate-12"
+      >
+        <div
+          class="w-full h-full border border-secondary"
+          data-alt="A macro close-up of a hand-carved Polynesian wooden sculpture with intricate geometric patterns, illuminated by warm sunset light in a luxury fine dining setting. The aesthetic is deep navy and gold with a sophisticated heritage feel."
+          style="
+            background-image: url(&quot;https://lh3.googleusercontent.com/aida-public/AB6AXuA0UsrYta_NAegZQFBkA-RgjpJjXXkBnZL0MjEWhCkEMcGXJv-qUXcJgxeCUnQ5uUfp3ngIjInLN6obTH3i74HfXEnDQ7VPbF6Lg-I5QZuqYBrC09eo2_aJJ2N_afPyyfjDxf-JGtL5y2MogYjgJlsUUPxAcBpGbvV8B2W-8LJ31OcMQpnvWUYp_F0C9nAACXiJccc6c0VV19DkSZ1eFa9ym_YQLyCAKR50kzMCjYMHAwH0Gnn6B0jC048dS1iy8TsxiiuJJoGas3s&quot;);
+          "
+        ></div>
+      </div>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="w-full py-12 px-margin-edge flex flex-col items-center gap-8 text-center border-t border-secondary/30 bg-primary"
+    >
+      <div
+        class="font-display-lg text-headline-md text-secondary tracking-widest uppercase"
+      >
+        AKOLU MANA
+      </div>
+      <nav class="flex flex-wrap justify-center gap-x-8 gap-y-4">
+        <a
+          class="font-label-sm text-label-sm text-on-primary-container hover:text-secondary transition-all uppercase"
+          href="{{DATA:SCREEN:SCREEN_5}}"
+          >The Story</a
+        ><a
+          class="font-label-sm text-label-sm text-on-primary-container hover:text-secondary transition-all uppercase"
+          href="code.html"
+          >Menu</a
+        ><a
+          class="font-label-sm text-label-sm text-on-primary-container hover:text-secondary transition-all uppercase"
+          href="codee.html"
+          >Reservations</a
+        ><a
+          class="font-label-sm text-label-sm text-on-primary-container hover:text-secondary transition-all uppercase"
+          href="{{DATA:SCREEN:SCREEN_7}}"
+          >Private Dining</a
+        ><a
+          class="font-label-sm text-label-sm text-on-primary-container hover:text-secondary transition-all uppercase"
+          href="{{DATA:SCREEN:SCREEN_5}}"
+          >Location</a
+        >
+      </nav>
+      <div class="flex gap-6 mt-4">
+        <a class="text-secondary hover:opacity-70 transition-opacity" href="#"
+          ><span class="material-symbols-outlined">share</span></a
+        >
+        <a class="text-secondary hover:opacity-70 transition-opacity" href="#"
+          ><span class="material-symbols-outlined">map</span></a
+        >
+        <a class="text-secondary hover:opacity-70 transition-opacity" href="#"
+          ><span class="material-symbols-outlined">mail</span></a
+        >
+      </div>
+      <p
+        class="font-label-sm text-[10px] text-on-primary-container opacity-60 mt-4 tracking-widest"
+      >
+        © 2026 AKOLU MANA RESTAURANT. ALL RIGHTS RESERVED.
+      </p>
+    </footer>
+    <!-- Micro-interactions Script -->
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        // Subtle parallax for the pattern
+        document.addEventListener("mousemove", (e) => {
+          const amount = 15;
+          const x = (e.clientX / window.innerWidth - 0.5) * amount;
+          const y = (e.clientY / window.innerHeight - 0.5) * amount;
+          const pattern = document.querySelector(".diamond-pattern");
+          if (pattern) {
+            pattern.style.transform = `translate(${x}px, ${y}px)`;
+          }
+        });
+
+        // Button interaction audio feedback (simulated)
+        const buttons = document.querySelectorAll("button, a");
+        buttons.forEach((btn) => {
+          btn.addEventListener("mouseenter", () => {
+            // Logic for subtle hover state changes can be added here
+          });
+        });
+      });
+    </script>
+  </body>
+</html>

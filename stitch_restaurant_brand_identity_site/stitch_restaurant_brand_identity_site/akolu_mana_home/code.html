@@ -1,0 +1,730 @@
+<!doctype html>
+<html class="light" lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>AKOLU MANA | Heritage Hospitality</title>
+    <!-- Fonts -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <!-- Material Icons -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "tertiary-container": "#24231e",
+              "on-primary-fixed-variant": "#334863",
+              "on-secondary-fixed-variant": "#5b4311",
+              "primary-fixed-dim": "#b3c8e8",
+              "surface-tint": "#4b607c",
+              "outline-variant": "#c4c6ce",
+              "tertiary-fixed-dim": "#c9c6bf",
+              "primary-container": "#0d243d",
+              "surface-container-low": "#edf4ff",
+              "surface-container-high": "#d9eaff",
+              error: "#ba1a1a",
+              "on-background": "#091d2e",
+              "surface-dim": "#c9dcf3",
+              "surface-container-highest": "#d1e4fb",
+              "on-primary-container": "#778caa",
+              "secondary-container": "#fdd798",
+              "on-primary-fixed": "#041c35",
+              "on-error-container": "#93000a",
+              "surface-container": "#e3efff",
+              "on-secondary-container": "#785c29",
+              "tertiary-fixed": "#e6e2da",
+              "inverse-primary": "#b3c8e8",
+              "on-secondary": "#ffffff",
+              primary: "#000e20",
+              "on-tertiary": "#ffffff",
+              "error-container": "#ffdad6",
+              outline: "#74777e",
+              "surface-bright": "#f7f9ff",
+              "primary-fixed": "#d3e4ff",
+              "on-primary": "#ffffff",
+              "inverse-surface": "#203243",
+              surface: "#f7f9ff",
+              "on-surface-variant": "#44474d",
+              "on-surface": "#091d2e",
+              "on-secondary-fixed": "#271900",
+              "secondary-fixed-dim": "#e6c183",
+              background: "#f7f9ff",
+              "on-tertiary-fixed-variant": "#484741",
+              "on-error": "#ffffff",
+              "on-tertiary-container": "#8c8a83",
+              "surface-variant": "#d1e4fb",
+              "on-tertiary-fixed": "#1c1c17",
+              secondary: "#755a26",
+              "surface-container-lowest": "#ffffff",
+              "inverse-on-surface": "#e8f2ff",
+              tertiary: "#0e0d09",
+              "secondary-fixed": "#ffdea8",
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+              lg: "0.5rem",
+              xl: "0.75rem",
+              full: "9999px",
+            },
+            spacing: {
+              gutter: "24px",
+              unit: "8px",
+              "section-padding": "80px",
+              "margin-edge": "32px",
+              "container-max": "1200px",
+            },
+            fontFamily: {
+              "body-lg": ["Manrope"],
+              "body-md": ["Manrope"],
+              "display-lg": ["Playfair Display"],
+              "headline-lg-mobile": ["Playfair Display"],
+              "headline-md": ["Playfair Display"],
+              "headline-lg": ["Playfair Display"],
+              "label-sm": ["Manrope"],
+            },
+            fontSize: {
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "display-lg": [
+                "48px",
+                {
+                  lineHeight: "56px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "headline-lg-mobile": [
+                "28px",
+                { lineHeight: "36px", fontWeight: "600" },
+              ],
+              "headline-md": [
+                "24px",
+                {
+                  lineHeight: "32px",
+                  letterSpacing: "0.05em",
+                  fontWeight: "600",
+                },
+              ],
+              "headline-lg": [
+                "32px",
+                { lineHeight: "40px", fontWeight: "600" },
+              ],
+              "label-sm": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.1em",
+                  fontWeight: "700",
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .lattice-pattern {
+        background-color: #f4eee5;
+        opacity: 90%;
+
+        /* A subtle geometric lattice effect inspired by the reference */
+      }
+      .diamond-lattice {
+        background-image:
+          repeating-linear-gradient(
+            45deg,
+            transparent,
+            transparent 20px,
+            rgba(117, 90, 38, 0.05) 20px,
+            rgba(117, 90, 38, 0.05) 21px
+          ),
+          repeating-linear-gradient(
+            -45deg,
+            transparent,
+            transparent 20px,
+            rgba(117, 90, 38, 0.05) 20px,
+            rgba(117, 90, 38, 0.05) 21px
+          );
+      }
+      .brass-corner-tl {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 40px;
+        height: 40px;
+        border-top: 2px solid #755a26;
+        border-left: 2px solid #755a26;
+        clip-path: polygon(0 0, 100% 0, 0 100%);
+      }
+      .brass-corner-br {
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 40px;
+        height: 40px;
+        border-bottom: 2px solid #755a26;
+        border-right: 2px solid #755a26;
+        clip-path: polygon(100% 0, 100% 100%, 0 100%);
+      }
+      .scroll-hide::-webkit-scrollbar {
+        display: none;
+      }
+      .dotted-leader {
+        flex-grow: 1;
+        border-bottom: 1px dotted rgba(117, 90, 38, 0.3);
+        margin: 0 8px;
+        position: relative;
+        top: -4px;
+      }
+    </style>
+    <style>
+      body {
+        min-height: max(884px, 100dvh);
+      }
+    </style>
+  </head>
+  <body
+    class="bg-background text-on-background overflow-x-hidden selection:bg-secondary selection:text-white"
+  >
+    <!-- TopAppBar -->
+    <header
+      class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-gutter py-4 max-w-container-max mx-auto border-b border-secondary/20 bg-primary dark:bg-primary"
+    >
+      <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-secondary cursor-pointer"
+          >menu</span
+        >
+      </div>
+      <h1
+        class="font-display-lg text-headline-md tracking-widest text-secondary dark:text-secondary-fixed"
+      >
+        <a href="code.html" class="">AKOLU MANA</a>
+      </h1>
+      <a
+        href="codee.html"
+        class="bg-secondary text-primary font-label-sm text-label-sm px-4 py-2 hover:bg-secondary-fixed-dim transition-colors duration-300 active:scale-95 inline-block"
+        >RESERVE</a
+      >
+    </header>
+    <main class="pt-20">
+      <!-- Hero Section -->
+      <section
+        class="relative min-h-[795px] flex flex-col items-center justify-center text-center px-gutter overflow-hidden lattice-pattern"
+      >
+        <!-- Background Image overlay -->
+        <div class="absolute inset-0 opacity-40 mix-blend-overlay">
+          <img
+            class="w-full h-full object-cover"
+            data-alt="A high-end restaurant interior with deep navy walls, warm gold accent lighting, and traditional Polynesian architectural details. The atmosphere is intimate and exclusive, with linen-draped tables and polished brass fixtures that gleam under soft spotlights. Large windows reveal a glimpse of a calm coastal evening. Luxurious and serene mood."
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAow0w7mYHg_ZgDbSvtxE0YKEidzFT-4RnLzvm1okSBcsi8pZxWF9oHUemIS8HhOQ59anMj4ScgTOsnj0RKEZzcKY5BSMzddf13cxMSE22ZkpR1qZxqFUX8G40aV1gxaIGjFZirJ8_6IxkPNlNy_d7hOPeRyhanzMErNMV8LE653rU6cwuC6LWPRn-V3RN1PCnWbGJH5LUsEX3fV4RXL3QjFBhO9IhEqP-7HQXbKHrKvPLTmqO8B0yK-NzT7VwlopoqIe25mDDGil8"
+          />
+        </div>
+        <!-- Content Container -->
+        <div
+          class="relative z-10 max-w-md mx-auto py-section-padding border border-secondary/30 bg-primary/80 backdrop-blur-sm p-margin-edge"
+        >
+          <div class="brass-corner-tl"></div>
+          <div class="brass-corner-br"></div>
+          <!-- Logo Mark -->
+          <div class="mb-10 inline-block">
+ 
+              <path
+                d="M50 10L10 90H90L50 10Z"
+                stroke="#755a26"
+                stroke-width="2"
+              ></path>
+              <circle
+                cx="50"
+                cy="50"
+                fill="none"
+                r="15"
+                stroke="#755a26"
+                stroke-width="2"
+              ></circle>
+              <path
+                d="M40 50C40 40 60 40 60 50C60 60 40 60 40 50Z"
+                stroke="#755a26"
+                stroke-width="2"
+              ></path>
+            </svg>
+          </div>
+          <h2
+            class="font-display-lg text-display-lg text-secondary mb-6 uppercase tracking-widest"
+          >
+            WELCOME
+          </h2>
+          <div class="w-12 h-[1px] bg-secondary mx-auto mb-8"></div>
+          <p
+            class="font-body-lg text-body-lg text-on-primary mb-6 italic leading-relaxed"
+          >
+            "Thank you for dining with us. Each dish has been carefully created
+            to celebrate flavour, quality, and togetherness."
+          </p>
+          <p
+            class="font-label-sm text-label-sm text-secondary tracking-widest uppercase"
+          >
+            — The Chef
+          </p>
+        </div>
+        <!-- Animated Scroll Indicator -->
+        <div
+          class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce flex flex-col items-center gap-2"
+        >
+          <span
+            class="text-secondary font-label-sm text-label-sm tracking-widest"
+            >MENU</span
+          >
+          <span class="material-symbols-outlined text-secondary"
+            >keyboard_arrow_down</span
+          >
+        </div>
+      </section>
+      <!-- Menu Section -->
+      <section
+        class="bg-surface-container-lowest py-section-padding diamond-lattice"
+      >
+        <div class="max-w-md mx-auto px-gutter">
+          <!-- STARTERS -->
+          <div class="mb-12">
+            <div class="flex items-center justify-center gap-4 mb-8">
+              <div class="h-[1px] bg-secondary/30 flex-1"></div>
+              <h3
+                class="font-headline-md text-headline-md text-primary tracking-widest uppercase text-center"
+              >
+                STARTERS
+              </h3>
+              <div class="h-[1px] bg-secondary/30 flex-1"></div>
+            </div>
+            <div class="space-y-6">
+              <div class="flex flex-col">
+                <div class="flex justify-between items-end mb-1">
+                  <span
+                    class="font-headline-md text-body-lg text-primary uppercase"
+                    >Pupu Platter</span
+                  >
+                  <div class="dotted-leader"></div>
+                  <span class="font-label-sm text-body-md text-secondary"
+                    >R145</span
+                  >
+                </div>
+                <p
+                  class="font-body-md text-label-sm text-on-surface-variant italic"
+                >
+                  A selection of small bites to share.
+                </p>
+              </div>
+              <div class="flex flex-col">
+                <div class="flex justify-between items-end mb-1">
+                  <span
+                    class="font-headline-md text-body-lg text-primary uppercase"
+                    >Ahi Tuna Poke</span
+                  >
+                  <div class="dotted-leader"></div>
+                  <span class="font-label-sm text-body-md text-secondary"
+                    >R135</span
+                  >
+                </div>
+                <p
+                  class="font-body-md text-label-sm text-on-surface-variant italic"
+                >
+                  Fresh island tuna with sesame and soy.
+                </p>
+              </div>
+              <div class="flex flex-col">
+                <div class="flex justify-between items-end mb-1">
+                  <span
+                    class="font-headline-md text-body-lg text-primary uppercase"
+                    >Coconut Garlic Mussels</span
+                  >
+                  <div class="dotted-leader"></div>
+                  <span class="font-label-sm text-body-md text-secondary"
+                    >R120</span
+                  >
+                </div>
+                <p
+                  class="font-body-md text-label-sm text-on-surface-variant italic"
+                >
+                  Steamed in a creamy herb coconut broth.
+                </p>
+              </div>
+              <div class="flex flex-col">
+                <div class="flex justify-between items-end mb-1">
+                  <span
+                    class="font-headline-md text-body-lg text-primary uppercase"
+                    >Polynesian Chicken Skewers</span
+                  >
+                  <div class="dotted-leader"></div>
+                  <span class="font-label-sm text-body-md text-secondary"
+                    >R110</span
+                  >
+                </div>
+                <p
+                  class="font-body-md text-label-sm text-on-surface-variant italic"
+                >
+                  Glazed with pineapple and ginger soy.
+                </p>
+              </div>
+              <div class="flex flex-col">
+                <div class="flex justify-between items-end mb-1">
+                  <span
+                    class="font-headline-md text-body-lg text-primary uppercase"
+                    >Taro Chips</span
+                  >
+                  <div class="dotted-leader"></div>
+                  <span class="font-label-sm text-body-md text-secondary"
+                    >R75</span
+                  >
+                </div>
+                <p
+                  class="font-body-md text-label-sm text-on-surface-variant italic"
+                >
+                  Crispy fried island taro with sea salt.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- SIGNATURE MAINS -->
+          <div class="mb-12">
+            <div class="flex items-center justify-center gap-4 mb-8">
+              <div class="h-[1px] bg-secondary/30 flex-1"></div>
+              <h3
+                class="font-headline-md text-headline-md text-primary tracking-widest uppercase text-center"
+              >
+                SIGNATURE MAINS
+              </h3>
+              <div class="h-[1px] bg-secondary/30 flex-1"></div>
+            </div>
+            <div class="space-y-6">
+              <div class="flex flex-col">
+                <div class="flex justify-between items-end mb-1">
+                  <span
+                    class="font-headline-md text-body-lg text-primary uppercase"
+                    >Kalua Pork</span
+                  >
+                  <div class="dotted-leader"></div>
+                  <span class="font-label-sm text-body-md text-secondary"
+                    >R225</span
+                  >
+                </div>
+                <p
+                  class="font-body-md text-label-sm text-on-surface-variant italic"
+                >
+                  Traditional slow-cooked pork with local spices.
+                </p>
+              </div>
+              <div class="flex flex-col">
+                <div class="flex justify-between items-end mb-1">
+                  <span
+                    class="font-headline-md text-body-lg text-primary uppercase"
+                    >Huli Huli Chicken</span
+                  >
+                  <div class="dotted-leader"></div>
+                  <span class="font-label-sm text-body-md text-secondary"
+                    >R235</span
+                  >
+                </div>
+                <p
+                  class="font-body-md text-label-sm text-on-surface-variant italic"
+                >
+                  Flame-grilled chicken in a sweet tropical glaze.
+                </p>
+              </div>
+              <div class="flex flex-col">
+                <div class="flex justify-between items-end mb-1">
+                  <span
+                    class="font-headline-md text-body-lg text-primary uppercase"
+                    >Island Seafood Grill</span
+                  >
+                  <div class="dotted-leader"></div>
+                  <span class="font-label-sm text-body-md text-secondary"
+                    >R250</span
+                  >
+                </div>
+                <p
+                  class="font-body-md text-label-sm text-on-surface-variant italic"
+                >
+                  Fresh local catch served with seasonal sides.
+                </p>
+              </div>
+              <div class="flex flex-col">
+                <div class="flex justify-between items-end mb-1">
+                  <span
+                    class="font-headline-md text-body-lg text-primary uppercase"
+                    >Coconut Curry Fish</span
+                  >
+                  <div class="dotted-leader"></div>
+                  <span class="font-label-sm text-body-md text-secondary"
+                    >R230</span
+                  >
+                </div>
+                <p
+                  class="font-body-md text-label-sm text-on-surface-variant italic"
+                >
+                  Catch of the day in a rich coconut base.
+                </p>
+              </div>
+              <div class="flex flex-col">
+                <div class="flex justify-between items-end mb-1">
+                  <span
+                    class="font-headline-md text-body-lg text-primary uppercase"
+                    >Luku Beef Short Ribs</span
+                  >
+                  <div class="dotted-leader"></div>
+                  <span class="font-label-sm text-body-md text-secondary"
+                    >R295</span
+                  >
+                </div>
+                <p
+                  class="font-body-md text-label-sm text-on-surface-variant italic"
+                >
+                  Braised tender ribs in a heritage recipe.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- VEGETARIAN -->
+          <div class="mb-12">
+            <div class="flex items-center justify-center gap-4 mb-8">
+              <div class="h-[1px] bg-secondary/30 flex-1"></div>
+              <h3
+                class="font-headline-md text-headline-md text-primary tracking-widest uppercase text-center"
+              >
+                VEGETARIAN
+              </h3>
+              <div class="h-[1px] bg-secondary/30 flex-1"></div>
+            </div>
+            <div class="space-y-6">
+              <div class="flex flex-col">
+                <div class="flex justify-between items-end mb-1">
+                  <span
+                    class="font-headline-md text-body-lg text-primary uppercase"
+                    >Island Vegetable Curry</span
+                  >
+                  <div class="dotted-leader"></div>
+                  <span class="font-label-sm text-body-md text-secondary"
+                    >R190</span
+                  >
+                </div>
+                <p
+                  class="font-body-md text-label-sm text-on-surface-variant italic"
+                >
+                  Seasonal garden vegetables in mild spices.
+                </p>
+              </div>
+              <div class="flex flex-col">
+                <div class="flex justify-between items-end mb-1">
+                  <span
+                    class="font-headline-md text-body-lg text-primary uppercase"
+                    >Tropical Buddha Bowl</span
+                  >
+                  <div class="dotted-leader"></div>
+                  <span class="font-label-sm text-body-md text-secondary"
+                    >R155</span
+                  >
+                </div>
+                <p
+                  class="font-body-md text-label-sm text-on-surface-variant italic"
+                >
+                  Grains, roasted vegetables, and citrus dressing.
+                </p>
+              </div>
+              <div class="flex flex-col">
+                <div class="flex justify-between items-end mb-1">
+                  <span
+                    class="font-headline-md text-body-lg text-primary uppercase"
+                    >Charred Cauliflower Steak</span
+                  >
+                  <div class="dotted-leader"></div>
+                  <span class="font-label-sm text-body-md text-secondary"
+                    >R155</span
+                  >
+                </div>
+                <p
+                  class="font-body-md text-label-sm text-on-surface-variant italic"
+                >
+                  Smoked and finished with island herbs.
+                </p>
+              </div>
+            </div>
+          </div>
+          <!-- FROM THE SEA -->
+          <div class="mb-8">
+            <div class="flex items-center justify-center gap-4 mb-8">
+              <div class="h-[1px] bg-secondary/30 flex-1"></div>
+              <h3
+                class="font-headline-md text-headline-md text-primary tracking-widest uppercase text-center"
+              >
+                FROM THE SEA
+              </h3>
+              <div class="h-[1px] bg-secondary/30 flex-1"></div>
+            </div>
+            <div class="space-y-6">
+              <div class="flex flex-col">
+                <div class="flex justify-between items-end mb-1">
+                  <span
+                    class="font-headline-md text-body-lg text-primary uppercase"
+                    >Grilled Mahi-Mahi</span
+                  >
+                  <div class="dotted-leader"></div>
+                  <span class="font-label-sm text-body-md text-secondary"
+                    >R230</span
+                  >
+                </div>
+                <p
+                  class="font-body-md text-label-sm text-on-surface-variant italic"
+                >
+                  Sustainably sourced, perfectly seared.
+                </p>
+              </div>
+              <div class="flex flex-col">
+                <div class="flex justify-between items-end mb-1">
+                  <span
+                    class="font-headline-md text-body-lg text-primary uppercase"
+                    >Garlic Butter Prawns</span
+                  >
+                  <div class="dotted-leader"></div>
+                  <span class="font-label-sm text-body-md text-secondary"
+                    >R255</span
+                  >
+                </div>
+                <p
+                  class="font-body-md text-label-sm text-on-surface-variant italic"
+                >
+                  Jumbo prawns sautéed in island aromatics.
+                </p>
+              </div>
+              <div class="flex flex-col">
+                <div class="flex justify-between items-end mb-1">
+                  <span
+                    class="font-headline-md text-body-lg text-primary uppercase"
+                    >Seared Tuna Steak</span
+                  >
+                  <div class="dotted-leader"></div>
+                  <span class="font-label-sm text-body-md text-secondary"
+                    >R220</span
+                  >
+                </div>
+                <p
+                  class="font-body-md text-label-sm text-on-surface-variant italic"
+                >
+                  Crusted with pepper and sea salt.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="flex justify-center mt-12">
+            <button
+              class="border border-primary text-primary font-label-sm text-label-sm px-10 py-3 uppercase tracking-widest hover:bg-primary hover:text-white transition-all duration-300"
+            >
+              View Full Menu
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- Signature Quote / Experience section -->
+      <section
+        class="py-section-padding bg-primary text-secondary text-center px-margin-edge border-t border-b border-secondary/20 overflow-hidden relative"
+      >
+        <div class="absolute inset-0 opacity-10">
+          <div class="w-full h-full diamond-lattice"></div>
+        </div>
+        <div class="relative z-10 max-w-container-max mx-auto">
+          <span
+            class="material-symbols-outlined text-secondary mb-4"
+            style="font-variation-settings: &quot;FILL&quot; 1"
+            >restaurant</span
+          >
+          <h4 class="font-headline-lg text-headline-lg mb-4 italic">
+            "An island journey on every plate."
+          </h4>
+          <p
+            class="font-body-md text-on-primary-container max-w-md mx-auto opacity-80"
+          >
+            Experience the heritage of Polynesian flavors reimagined with
+            contemporary culinary mastery.
+          </p>
+        </div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="w-full py-section-padding px-margin-edge flex flex-col items-center gap-unit text-center bg-primary dark:bg-tertiary-container border-t border-secondary/30"
+    >
+      <h2
+        class="font-display-lg text-headline-md text-secondary mb-4 uppercase tracking-[0.2em]"
+      >
+        <a href="{{DATA:SCREEN:SCREEN_5}}" class="">AKOLU MANA</a>
+      </h2>
+      <nav class="flex flex-wrap justify-center gap-6 mb-8">
+        <a
+          class="font-label-sm text-label-sm text-on-primary-container hover:text-secondary transition-all uppercase tracking-widest"
+          href="{{DATA:SCREEN:SCREEN_5}}"
+          >The Story</a
+        ><a
+          class="font-label-sm text-label-sm text-secondary-fixed font-bold hover:text-secondary transition-all uppercase tracking-widest"
+          href="{{DATA:SCREEN:SCREEN_5}}"
+          >Menu</a
+        ><a
+          class="font-label-sm text-label-sm text-on-primary-container hover:text-secondary transition-all uppercase tracking-widest"
+          href="{{DATA:SCREEN:SCREEN_3}}"
+          >Reservations</a
+        ><a
+          class="font-label-sm text-label-sm text-on-primary-container hover:text-secondary transition-all uppercase tracking-widest"
+          href="{{DATA:SCREEN:SCREEN_7}}"
+          >Private Dining</a
+        ><a
+          class="font-label-sm text-label-sm text-on-primary-container hover:text-secondary transition-all uppercase tracking-widest"
+          href="{{DATA:SCREEN:SCREEN_5}}"
+          >Location</a
+        >
+      </nav>
+      <div class="flex gap-6 mb-8">
+        <span
+          class="material-symbols-outlined text-secondary cursor-pointer hover:scale-110 transition-transform"
+          >share</span
+        >
+        <span
+          class="material-symbols-outlined text-secondary cursor-pointer hover:scale-110 transition-transform"
+          >location_on</span
+        >
+        <span
+          class="material-symbols-outlined text-secondary cursor-pointer hover:scale-110 transition-transform"
+          >mail</span
+        >
+      </div>
+      <p
+        class="font-label-sm text-label-sm text-on-primary-container opacity-60 tracking-wider"
+      >
+        © 2024 AKOLU MANA RESTAURANT. ALL RIGHTS RESERVED.
+      </p>
+    </footer>
+    <!-- Interaction Script -->
+    <script>
+      // Simple scroll reveal or header transparency logic if needed
+      window.addEventListener("scroll", () => {
+        const header = document.querySelector("header");
+        if (window.scrollY > 50) {
+          header.classList.add("shadow-lg");
+          header.style.backgroundColor = "rgba(0, 14, 32, 0.95)";
+        } else {
+          header.classList.remove("shadow-lg");
+          header.style.backgroundColor = "#000e20";
+        }
+      });
+    </script>
+  </body>
+</html>

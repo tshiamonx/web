@@ -1,0 +1,599 @@
+<!doctype html>
+<html class="scroll-smooth" lang="en" style="">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>AKOLU MANA | Elevated Coastal Luxury</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&amp;family=Montserrat:wght@100..900&amp;family=Libre+Franklin:wght@100..900&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+      rel="stylesheet"
+    />
+    <script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              outline: "#7f756a",
+              "secondary-container": "#b7dbfd",
+              "error-container": "#ffdad6",
+              "on-error-container": "#93000a",
+              "primary-fixed": "#ffddb3",
+              "on-tertiary-fixed-variant": "#494640",
+              "surface-dim": "#dcd9d9",
+              "on-secondary": "#ffffff",
+              surface: "#fbf9f8",
+              "surface-bright": "#fbf9f8",
+              "surface-variant": "#e4e2e1",
+              "on-tertiary": "#ffffff",
+              "on-surface": "#1b1c1c",
+              primary: "#725a39",
+              error: "#ba1a1a",
+              "surface-container-high": "#eae8e7",
+              background: "#fbf9f8",
+              "on-surface-variant": "#4e453c",
+              "surface-tint": "#725a39",
+              "on-secondary-fixed": "#001e31",
+              "inverse-primary": "#e1c199",
+              "on-primary-container": "#5b4525",
+              "tertiary-fixed-dim": "#cbc6bd",
+              "on-error": "#ffffff",
+              "outline-variant": "#d1c4b8",
+              "surface-container": "#f0eded",
+              "primary-container": "#d2b38b",
+              "surface-container-low": "#f6f3f2",
+              "inverse-surface": "#303030",
+              "on-tertiary-container": "#4b4842",
+              "on-secondary-container": "#3d617d",
+              "on-tertiary-fixed": "#1d1b16",
+              "tertiary-fixed": "#e7e2d9",
+              "on-primary": "#ffffff",
+              secondary: "#3e627f",
+              "on-background": "#1b1c1c",
+              "surface-container-highest": "#e4e2e1",
+              "tertiary-container": "#bcb7af",
+              "secondary-fixed": "#cce6ff",
+              "primary-fixed-dim": "#e1c199",
+              "on-secondary-fixed-variant": "#254a66",
+              "on-primary-fixed-variant": "#594323",
+              "inverse-on-surface": "#f3f0f0",
+              "secondary-fixed-dim": "#a7cbeb",
+              tertiary: "#615e57",
+              "surface-container-lowest": "#ffffff",
+              "on-primary-fixed": "#291801",
+              "brand-navy": "#173e59",
+              "brand-gold": "#d2b38b",
+              "brand-cream": "#f4eee5",
+            },
+            borderRadius: {
+              DEFAULT: "0.125rem",
+              lg: "0.25rem",
+              xl: "0.5rem",
+              full: "0.75rem",
+            },
+            spacing: {
+              "container-max": "1280px",
+              "margin-mobile": "20px",
+              unit: "8px",
+              "margin-desktop": "64px",
+              gutter: "24px",
+            },
+            fontFamily: {
+              "headline-lg": ["Playfair Display"],
+              "body-lg": ["Libre Franklin"],
+              "display-lg": ["Playfair Display"],
+              "label-sm": ["Montserrat"],
+              "body-md": ["Libre Franklin"],
+              "headline-md": ["Playfair Display"],
+              "display-lg-mobile": ["Playfair Display"],
+            },
+            fontSize: {
+              "headline-lg": [
+                "32px",
+                { lineHeight: "40px", fontWeight: "600" },
+              ],
+              "body-lg": ["18px", { lineHeight: "28px", fontWeight: "400" }],
+              "display-lg": [
+                "64px",
+                {
+                  lineHeight: "72px",
+                  letterSpacing: "-0.02em",
+                  fontWeight: "700",
+                },
+              ],
+              "label-sm": [
+                "12px",
+                {
+                  lineHeight: "16px",
+                  letterSpacing: "0.1em",
+                  fontWeight: "600",
+                },
+              ],
+              "body-md": ["16px", { lineHeight: "24px", fontWeight: "400" }],
+              "headline-md": [
+                "24px",
+                { lineHeight: "32px", fontWeight: "600" },
+              ],
+              "display-lg-mobile": [
+                "40px",
+                {
+                  lineHeight: "48px",
+                  letterSpacing: "-0.01em",
+                  fontWeight: "700",
+                },
+              ],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      .material-symbols-outlined {
+        font-variation-settings:
+          "FILL" 0,
+          "wght" 300,
+          "GRAD" 0,
+          "opsz" 24;
+      }
+      .reveal-on-scroll {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: all 0.8s ease-out;
+      }
+      .reveal-on-scroll.active {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+  <body class="bg-brand-cream text-on-surface font-body-md overflow-x-hidden">
+    <!-- TopAppBar -->
+    <header
+  class="fixed top-0 w-full z-50 bg-brand-cream/80 backdrop-blur-md border-b border-brand-gold/20 shadow-sm"
+>
+  <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+    <div class="flex items-center justify-between h-20">
+
+      <!-- Logo -->
+      <a href="#" class="flex items-center">
+        <img
+          src="logo.png"
+          alt="Akolu Mana Logo"
+          class="h-14 md:h-16 w-auto object-contain"
+        />
+      </a>
+
+      <!-- Navigation -->
+      <nav class="hidden md:flex items-center gap-12">
+        <a
+          href="#story"
+          class="font-label-sm text-label-sm tracking-widest uppercase text-brand-navy hover:text-brand-gold transition-colors"
+        >
+          Story
+        </a>
+
+        <a
+          href="#menu"
+          class="font-label-sm text-label-sm tracking-widest uppercase text-brand-navy hover:text-brand-gold transition-colors"
+        >
+          Menu
+        </a>
+
+        <a
+          href="#reservations"
+          class="font-label-sm text-label-sm tracking-widest uppercase text-brand-navy hover:text-brand-gold transition-colors"
+        >
+          Reservations
+        </a>
+      </nav>
+
+      <!-- Reserve Button -->
+      <button
+        class="bg-brand-navy text-brand-cream px-6 py-2 font-label-sm tracking-widest hover:bg-brand-navy/90 transition-all"
+      >
+        RESERVE
+      </button>
+
+    </div>
+  </div>
+</header>
+    <main>
+      <!-- Hero Section -->
+      <section
+        class="relative h-screen flex items-center justify-center pt-20 overflow-hidden"
+      >
+        <div class="absolute inset-0 z-0">
+          <img
+            alt="The Spirit of Polynesia Hero"
+            class="w-full h-full object-cover brightness-[0.85]"
+            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCggEowb4WLG7wa2TFzZztYbM2ZHaFKSSEOYxyd_mJUV5bQR8NdkOjCc-IJ9TQGtEmjFQHp0BUPk5x2DEeiHfmkpGw_4hlKESRPlAlcYGqY_Lmq2q8agF1Ihrdn1rnEC-lqBB-8PyL6dsFnByJnI8JxxQjGZmslzUZiYBBOebKsMKjiwKThka7FYxhvQGAH06rXx8ajiSfTCNA2dLJT9gh17NdIzN3CzFhC4XjVSikgzBUtjvMPS6ykdOLen6uZCaoaYP8Zse2jCpU"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-b from-transparent via-brand-cream/40 to-brand-cream"
+          ></div>
+        </div>
+        <div
+          class="relative z-10 text-center px-margin-mobile max-w-4xl mx-auto"
+        >
+          <p
+            class="font-label-sm text-label-sm text-brand-gold uppercase tracking-[0.3em] mb-4 reveal-on-scroll active"
+          >
+            Est. 2024
+          </p>
+          <h2
+            class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-brand-navy mb-6 reveal-on-scroll active"
+            style="
+              transition-delay: 100ms;
+              text-shadow: rgba(0, 0, 0, 0.2) 0px 2px 4px;
+            "
+          >
+            The Spirit of Polynesia
+          </h2>
+          <div
+            class="w-24 h-[1px] bg-brand-gold mx-auto mb-6 reveal-on-scroll active"
+            style="transition-delay: 200ms"
+          ></div>
+          <p
+            class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto reveal-on-scroll active"
+            style="
+              transition-delay: 300ms;
+              text-shadow: rgba(0, 0, 0, 0.15) 0px 1px 2px;
+            "
+          >
+            An island journey on every plate. Experience the curated flavors of
+            the Pacific, where traditional techniques meet modern coastal
+            refinement.
+          </p>
+          <div
+            class="mt-12 reveal-on-scroll active"
+            style="transition-delay: 400ms"
+          >
+            <button
+              class="border border-brand-gold text-brand-gold px-10 py-4 font-label-sm text-label-sm hover:bg-brand-gold hover:text-brand-navy transition-all duration-500 uppercase tracking-widest"
+            >
+              EXPLORE THE COAST
+            </button>
+          </div>
+        </div>
+        <div
+          class="absolute bottom-10 left-1/2 -translate-x-1/2 animate-bounce opacity-50"
+        >
+          <span
+            class="material-symbols-outlined text-brand-gold"
+            data-icon="keyboard_double_arrow_down"
+            >keyboard_double_arrow_down</span
+          >
+        </div>
+      </section>
+      <!-- Our Story Section -->
+<section id="story" class="py-24 md:py-32 bg-brand-cream">
+        <div
+          class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 gap-16 items-center"
+        >
+          <div class="reveal-on-scroll active">
+            <div class="relative aspect-[4/5] overflow-hidden rounded-lg">
+              <img
+                class="w-full h-full object-cover"
+                data-alt="A sophisticated close-up of a hand-woven artisan basket next to a pristine white porcelain bowl filled with tropical sea salt. The lighting is soft morning coastal sunlight, casting long, elegant shadows across a textured cream linen tablecloth. The composition is minimalist and high-end editorial, evoking a sense of tranquil luxury and craftsmanship."
+                src="https://i.pinimg.com/736x/e0/18/ec/e018ec14f579fa8b0765c436d386f0f0.jpg"
+              />
+              <div
+                class="absolute inset-0 border-[12px] border-brand-cream/20 pointer-events-none"
+              ></div>
+            </div>
+          </div>
+          <div
+            class="space-y-8 reveal-on-scroll active"
+            style="transition-delay: 200ms"
+          >
+            <span
+              class="font-label-sm text-label-sm text-brand-gold uppercase tracking-[0.2em]"
+              >Our Heritage</span
+            >
+            <h3 class="font-headline-lg text-headline-lg text-brand-navy">
+              Sophisticated Tradition
+            </h3>
+            <p
+              class="font-body-md text-body-md text-on-surface-variant leading-relaxed"
+            >
+              Akolu Mana represents the convergence of ancient Polynesian wisdom
+              and contemporary culinary artistry. We source our ingredients
+              directly from island cooperatives, ensuring every spice, fish, and
+              fruit carries the authentic mana of its origin.
+            </p>
+            <p
+              class="font-body-md text-body-md text-on-surface-variant leading-relaxed"
+            >
+              Our space is designed as a sanctuary a breathable, sun-drenched
+              environment where the pace of life slows to match the rhythm of
+              the tides. Here, luxury isn't just a detail; it's the quiet space
+              between the waves.
+            </p>
+            <div class="pt-4">
+              <a
+                class="font-label-sm text-label-sm text-brand-gold border-b border-brand-gold/30 hover:border-brand-gold transition-all pb-1 tracking-widest uppercase"
+                href="#"
+                >READ OUR FULL STORY</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- Featured Menu Section -->
+      <section id="menu" class="py-24 md:py-32 bg-surface-container-low/30">
+        <div
+          class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop"
+        >
+          <div class="text-center mb-20 reveal-on-scroll active">
+            <h3 class="font-headline-lg text-headline-lg text-brand-navy mb-4">
+              Curation of the Isles
+            </h3>
+            <p
+              class="font-label-sm text-label-sm text-brand-gold uppercase tracking-[0.3em]"
+            >
+              Seasonally Inspired
+            </p>
+            <div class="w-16 h-[1px] bg-brand-gold mx-auto mt-6"></div>
+          </div>
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-x-20 gap-y-12">
+            <!-- Menu Item 1 -->
+            <div
+              class="flex flex-col gap-2 reveal-on-scroll active"
+              style="transition-delay: 100ms"
+            >
+              <div
+                class="flex justify-between items-baseline border-b border-brand-gold/20 pb-2"
+              >
+                <h4 class="font-headline-md text-headline-md text-brand-navy">
+                  Pupu Platter
+                </h4>
+                <span class="font-label-sm text-label-sm text-brand-gold"
+                  >135</span
+                >
+              </div>
+              <p class="font-body-md text-on-surface-variant italic">
+                Artisanal selection of glazed ribs, coconut prawns, and island
+                skewers.
+              </p>
+            </div>
+            <!-- Menu Item 2 -->
+            <div
+              class="flex flex-col gap-2 reveal-on-scroll active"
+              style="transition-delay: 200ms"
+            >
+              <div
+                class="flex justify-between items-baseline border-b border-brand-gold/20 pb-2"
+              >
+                <h4 class="font-headline-md text-headline-md text-brand-navy">
+                  Ahi Tuna Poke
+                </h4>
+                <span class="font-label-sm text-label-sm text-brand-gold"
+                  >125</span
+                >
+              </div>
+              <p class="font-body-md text-on-surface-variant italic">
+                Hand-cut yellowfin, kukui nut oil, sea kelp, and taro crisps.
+              </p>
+            </div>
+            <!-- Menu Item 3 -->
+            <div
+              class="flex flex-col gap-2 reveal-on-scroll active"
+              style="transition-delay: 300ms"
+            >
+              <div
+                class="flex justify-between items-baseline border-b border-brand-gold/20 pb-2"
+              >
+                <h4 class="font-headline-md text-headline-md text-brand-navy">
+                  Kalua Pork
+                </h4>
+                <span class="font-label-sm text-label-sm text-brand-gold"
+                  >R120</span
+                >
+              </div>
+              <p class="font-body-md text-on-surface-variant italic">
+                Slow-roasted overnight in ti leaves, served with heirloom
+                cabbage.
+              </p>
+            </div>
+            <!-- Menu Item 4 -->
+            <div
+              class="flex flex-col gap-2 reveal-on-scroll active"
+              style="transition-delay: 400ms"
+            >
+              <div
+                class="flex justify-between items-baseline border-b border-brand-gold/20 pb-2"
+              >
+                <h4 class="font-headline-md text-headline-md text-brand-navy">
+                  Huli Huli Chicken
+                </h4>
+                <span class="font-label-sm text-label-sm text-brand-gold"
+                  >R110</span
+                >
+              </div>
+              <p class="font-body-md text-on-surface-variant italic">
+                Chargrilled over kiawe wood with pineapple reduction and jasmine
+                rice.
+              </p>
+            </div>
+            <!-- Menu Item 5 -->
+            <div
+              class="flex flex-col gap-2 reveal-on-scroll lg:col-span-2 max-w-xl mx-auto w-full active"
+              style="transition-delay: 500ms"
+            >
+              <div
+                class="flex justify-between items-baseline border-b border-brand-gold/20 pb-2"
+              >
+                <h4 class="font-headline-md text-headline-md text-brand-navy">
+                  Island Vegetable Curry
+                </h4>
+                <span class="font-label-sm text-label-sm text-brand-gold"
+                  >R175
+              </div>
+              <p
+                class="font-body-md text-on-surface-variant italic text-center"
+              >
+                Locally sourced taro, sweet potato, and seasonal greens in
+                spiced coconut velvet.
+              </p>
+            </div>
+          </div>
+          <div class="mt-20 text-center reveal-on-scroll active">
+            <button
+              class="bg-brand-navy text-brand-cream px-12 py-4 font-label-sm text-label-sm tracking-widest uppercase hover:shadow-xl transition-all"
+            >
+              VIEW FULL MENU
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- Experience Section -->
+      <section class="relative py-32 md:py-48 bg-brand-navy overflow-hidden">
+        <div class="absolute inset-0 opacity-40">
+          <img
+            class="w-full h-full object-cover mix-blend-overlay"
+            data-alt="A cinematic, wide-angle shot of a luxurious beachfront dining terrace at dusk. Soft golden lanterns hang from palm trees, illuminating tables draped in fine white linen. The deep blue Pacific Ocean waves gently lap against the shore in the background. The lighting is warm, inviting, and exclusive, capturing the essence of high-end coastal luxury."
+            src="https://i.pinimg.com/736x/64/59/75/64597575f5272db75cfa2665cbb21ffe.jpg" />
+        </div>
+        <div
+          class="relative z-10 max-w-4xl mx-auto text-center px-margin-mobile"
+        >
+          <h3
+            class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-brand-cream mb-8 reveal-on-scroll active"
+          >
+            Book an Experience
+          </h3>
+          <p
+            class="font-body-lg text-body-lg text-brand-cream/80 mb-12 reveal-on-scroll active"
+            style="
+              transition-delay: 300ms;
+              text-shadow: rgba(0, 0, 0, 0.15) 0px 1px 2px;
+            "
+          >
+            Join us for an evening of culinary storytelling. Reservations are
+            highly recommended to ensure the finest island hospitality.
+          </p>
+          <div
+            class="flex flex-col md:flex-row justify-center gap-6 reveal-on-scroll active"
+            style="transition-delay: 200ms"
+          >
+            <button
+              class="bg-brand-gold text-brand-navy px-12 py-5 font-label-sm text-label-sm tracking-[0.2em] font-bold uppercase transition-all hover:scale-105 active:scale-95"
+            >
+              PRIVATE DINING
+            </button>
+            <button
+              class="border-2 border-brand-cream text-brand-cream px-12 py-5 font-label-sm text-label-sm tracking-[0.2em] font-bold uppercase transition-all hover:bg-brand-cream hover:text-brand-navy"
+            >
+              RESERVATIONS
+            </button>
+          </div>
+        </div>
+        <!-- Subtle Gold Accent Line -->
+        <div
+          class="absolute bottom-0 left-0 w-full h-[1px] bg-gradient-to-r from-transparent via-brand-gold to-transparent opacity-30"
+        ></div>
+      </section>
+    </main>
+    <!-- Footer -->
+    <footer
+      class="bg-surface-container-low border-t border-brand-gold/10 py-20"
+    >
+      <div
+        class="flex flex-col items-center gap-12 px-margin-mobile md:px-margin-desktop max-w-container-max mx-auto"
+      >
+        <div class="text-center">
+          <h2
+            class="font-headline-md text-headline-md text-brand-navy tracking-widest uppercase mb-2"
+          >
+            AKOLU MANA
+          </h2>
+
+        </div>
+        <nav class="flex flex-wrap justify-center gap-8 md:gap-16">
+          <a
+            class="font-label-sm text-label-sm text-on-surface-variant hover:text-brand-gold transition-colors tracking-widest uppercase"
+            href="#"
+            >STORY</a
+          >
+          <a
+            class="font-label-sm text-label-sm text-on-surface-variant hover:text-brand-gold transition-colors tracking-widest uppercase"
+            href="#"
+            >MENU</a
+          >
+          <a
+            class="font-label-sm text-label-sm text-on-surface-variant hover:text-brand-gold transition-colors tracking-widest uppercase"
+            href="#"
+            >RESERVATIONS</a
+          >
+          <a
+            class="font-label-sm text-label-sm text-on-surface-variant hover:text-brand-gold transition-colors tracking-widest uppercase"
+            href="#"
+            >LOCATION</a
+          >
+        </nav>
+        <div class="flex gap-6">
+          <span
+            class="material-symbols-outlined text-brand-navy cursor-pointer hover:text-brand-gold transition-colors"
+            data-icon="share"
+            >share</span
+          >
+          <span
+            class="material-symbols-outlined text-brand-navy cursor-pointer hover:text-brand-gold transition-colors"
+            data-icon="local_dining"
+            >local_dining</span
+          >
+          <span
+            class="material-symbols-outlined text-brand-navy cursor-pointer hover:text-brand-gold transition-colors"
+            data-icon="restaurant"
+            >restaurant</span
+          >
+        </div>
+        <div class="w-full max-w-xs h-[1px] bg-brand-gold/20"></div>
+        <p
+          class="font-label-sm text-[10px] text-on-surface-variant/60 tracking-widest"
+        >
+          © 2024 AKOLU MANA RESTAURANT. ALL RIGHTS RESERVED.
+        </p>
+      </div>
+    </footer>
+    <script>
+      // Intersection Observer for scroll animations
+      const observerOptions = {
+        threshold: 0.1,
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("active");
+          }
+        });
+      }, observerOptions);
+
+      document
+        .querySelectorAll(".reveal-on-scroll")
+        .forEach((el) => observer.observe(el));
+
+      // Sticky Header Effect
+      window.addEventListener("scroll", () => {
+        const header = document.querySelector("header");
+        if (window.scrollY > 50) {
+          header.classList.add("py-2");
+          header.classList.remove("py-4");
+        } else {
+          header.classList.add("py-4");
+          header.classList.remove("py-2");
+        }
+      });
+    </script>
+  </body>
+</html>
